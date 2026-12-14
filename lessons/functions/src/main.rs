@@ -14,7 +14,7 @@ fn is_adult(age: u32) -> bool {
 fn describe_age(age: u32) -> &'static str {
     if age < 13 {
         "You are a child"
-    } else if age >= 13 && age < 18 {
+    } else if age < 18 {
         "You are a teenager"
     } else {
         "You are an adult"
@@ -23,13 +23,17 @@ fn describe_age(age: u32) -> &'static str {
 
 fn main() {
     let name = "Faisal";
-    greet(name, 23);
+    let age = 23;
+
+    greet(name, age);
+
     let result = double(10);
     println!("double of {} is {}", 10, result);
-    let adult = is_adult(23);
-    println!("{} is an adult ? {}", name, adult);
-    println!("describe age of {}", name);
-    let description = describe_age(23);
-    println!("{}", description);
-    // describe_age(23);
+
+    let adult = is_adult(age);
+    println!("{} is an adult? {}", name, adult);
+
+    println!("{} -> {}", age, describe_age(age));
+    println!("{} -> {}", 5, describe_age(5));
+    println!("{} -> {}", 15, describe_age(15));
 }
