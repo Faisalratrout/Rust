@@ -37,4 +37,5 @@ fn main() {
     println!(" {:?}", zeros);
     // let mixed = [1, "two", 3];
     // println!("{}", arr[10]);
+    // println!("{}", person.5);
 }
